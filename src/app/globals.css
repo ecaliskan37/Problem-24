@@ -1,0 +1,35 @@
+@import 'tailwindcss';
+@theme {
+  --animate-fade-in: fade-in 1s ease-in-out forwards;
+  --animate-fade-out: fade-out 1s ease-in-out forwards;
+
+  @keyframes fade-in {
+    0% {
+      background-color: transparent;
+    }
+    100% {
+      background-color: var(--color-red-300);
+    }
+  }
+
+  @keyframes fade-out {
+    0% {
+      background-color: var(--color-red-600);
+    }
+    100% {
+      background-color: transparent;
+    }
+  }
+}
+
+:root {
+  --acme-canvas-color: oklch(0.646 0.222 41.116);
+}
+
+@theme {
+  /* --color-*: initial; */
+  --color-midnight: yellow;
+  --color-canvas: var(--acme-canvas-color);
+  --color-tahiti: #3ab7bf;
+  --color-bermuda: #78dcca;
+}
